@@ -29,6 +29,14 @@ cd dasafio_cubos
 npm install
 ```
 
+Crie o arquivo `.env` a partir do modelo e preencha os valores:
+
+```bash
+cp .env.example .env
+```
+
+> O `.env` contém credenciais e não deve ser versionado.
+
 ---
 
 ## 📦 Utilizando Docker
